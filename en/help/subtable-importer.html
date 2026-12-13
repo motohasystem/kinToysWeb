@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Subtable importer | kinToys</title>
+    <meta name="description" content="On the add or edit screen, adds the CSV in your clipboard to a table as new rows. The first line is matched against the table's column names.">
+    <meta property="og:title" content="Subtable importer | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/subtable-importer">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/subtable-importer">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/subtable-importer">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Subtable importer</h1>
+                <p>On the add or edit screen, adds the CSV in your clipboard to a table as new rows. The first line is matched against the table's column names.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/subtable-importer" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>On the add or edit screen of a record, adds the CSV in your clipboard to a table (subtable) as new rows. Bring in line items prepared in Excel or elsewhere without typing them one row at a time.</p>
+                <h2>Setup</h2>
+                <ol>
+                    <li>On the options page, turn on "Enable Subtable Importer" and press "save".</li>
+                    <li>Reload the kintone page.</li>
+                </ol>
+                <h2>How to use it</h2>
+                <ol>
+                    <li>Copy a comma-separated CSV whose first line is a header. The header must match the <b>column names (field names)</b> of the table.
+                        <pre><code>Item,Quantity,Unit price
+Apple,3,120
+Orange,10,60</code></pre></li>
+                    <li>Open the add or edit screen of a record. An orange <b>⬇</b> button appears at the bottom right of the table.</li>
+                    <li>Press ⬇ and the CSV rows are appended to the table.</li>
+                </ol>
+                <p>The first time, the browser asks for permission to read the clipboard. Choose "Allow".</p>
+                <h2>Limitations</h2>
+                <ul>
+                    <li>Only commas are supported as the delimiter, and a value cannot contain a comma.</li>
+                    <li>Only columns where text is typed directly, such as single-line text and number, are filled in. Columns such as drop-downs and dates are left empty.</li>
+                    <li>Columns whose header does not match are not imported.</li>
+                    <li>If the clipboard does not contain CSV, nothing happens.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

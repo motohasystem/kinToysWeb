@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Templates | kinToys</title>
+    <meta name="description" content="Build text such as an email body by writing %field_code% where a record value should go. You can save several templates by name and switch between them.">
+    <meta property="og:title" content="Templates | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/template">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/template">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/template">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Templates</h1>
+                <p>Build text such as an email body by writing %field_code% where a record value should go. You can save several templates by name and switch between them.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/template" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>Fills the values of a kintone record into text you prepared in advance, and copies the result. Create an email body, a chat report or a prompt for a generative AI from a record in an instant.</p>
+                <h2>Creating a template</h2>
+                <ol>
+                    <li>Open the options page from "options" in the popup.</li>
+                    <li>Enter a "Template Name" and write the template in the text area.</li>
+                    <li>Press "save". Saved templates can be selected from "History".</li>
+                </ol>
+                <h2>Syntax</h2>
+                <p>Write a field code between <code>%</code> signs where the value should go.</p>
+                <pre><code>Dear %company_name%,
+
+Invoice number: %invoice_number%
+Total: %total_amount%</code></pre>
+                <p>For a table (subtable), the part between <code>%TABLE_FIELD_CODE{</code> and <code>}%</code> is repeated for every row.</p>
+                <pre><code>Items:
+%items{
+%item_name%  x%quantity%  %amount%
+}%</code></pre>
+                <ul>
+                    <li>Field codes are case-sensitive.</li>
+                    <li>A field code that does not exist is left as it is.</li>
+                    <li>In the record view, number and calculated fields are filled in as displayed on screen (with thousands separators and units).</li>
+                </ul>
+                <h2>Copying with a template</h2>
+                <p>Select template in <a href="record-format">Record format</a> in the popup.</p>
+                <ul>
+                    <li><a href="grab-copy">Grab Copy</a> in the record view: fills in the record on screen.</li>
+                    <li><a href="grab-copy">Grab Copy</a> in the list view: fills in each record on screen, one after another.</li>
+                    <li>Clicking a row in the list view (<a href="quick-copy">click to copy</a> with record): fills in the record of that row.</li>
+                </ul>
+                <h2>Managing and moving templates</h2>
+                <p>Open "Manage templates" on the options page to reorder, delete, import and export templates.</p>
+                <p class="note">Templates are saved only in the browser on this device and are not synced between devices. To use them on another device, export them to a JSON file and import it there.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

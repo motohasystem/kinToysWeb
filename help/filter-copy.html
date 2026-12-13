@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>絞り込み条件のコピー／ペースト | kinToys</title>
+    <meta name="description" content="一覧の「絞り込む」ダイアログの条件とソートを、⬆️ で JSON としてコピーし、⬇️ で別の一覧やアプリに貼り付けます。">
+    <meta property="og:title" content="絞り込み条件のコピー／ペースト | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/filter-copy">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/filter-copy">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/filter-copy">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>絞り込み条件のコピー／ペースト</h1>
+                <p>一覧の「絞り込む」ダイアログの条件とソートを、⬆️ で JSON としてコピーし、⬇️ で別の一覧やアプリに貼り付けます。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/filter-copy" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>一覧画面の「絞り込む」ダイアログのタイトル部分に、<b>⬆️（コピー）</b>と <b>⬇️（ペースト）</b>のアイコンが表示されます。</p>
+                <ul>
+                    <li><b>⬆️</b>: 現在の絞り込み条件・「すべて／いずれか」の指定・ソートを JSON としてコピーします。</li>
+                    <li><b>⬇️</b>: クリップボードの JSON を、開いているダイアログに反映します。</li>
+                </ul>
+                <p>よく使う絞り込みを別の一覧や別のアプリで再利用したり、メモやチャットに残して共有したりできます。</p>
+                <h2>使い方</h2>
+                <ol>
+                    <li>一覧画面で絞り込みのアイコンを押してダイアログを開き、⬆️ を押します。</li>
+                    <li>貼り付けたい一覧で同じダイアログを開き、⬇️ を押します。</li>
+                    <li>ダイアログの「適用」を押すと、一覧に反映されます。</li>
+                </ol>
+                <h2>JSON の形式</h2>
+                <pre><code>{
+  "conditions": [
+    { "field": "ステータス", "operator": "次のいずれかを含む", "values": ["対応中"] },
+    { "field": "会社名", "operator": "次を含む", "value": "サンプル" }
+  ],
+  "junction": "and",
+  "sort": [
+    { "field": "レコード番号", "order": "昇順" }
+  ]
+}</code></pre>
+                <h2>注意点</h2>
+                <ul>
+                    <li>ペーストすると、すでに入力されている条件は<b>すべてクリアしてから</b>反映されます。</li>
+                    <li>別のアプリに貼り付けたとき、存在しないフィールドの条件はスキップされます。</li>
+                    <li>フィールドや演算子は画面に表示される名前で記録されます。kintone の表示言語が違う環境では反映されないことがあります。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

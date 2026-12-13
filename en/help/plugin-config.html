@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Export / import plug-in settings | kinToys</title>
+    <meta name="description" content="Saves a plug-in's settings to a JSON file and loads them into the same plug-in in another app or environment.">
+    <meta property="og:title" content="Export / import plug-in settings | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/plugin-config">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/plugin-config">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/plugin-config">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Export / import plug-in settings</h1>
+                <p>Saves a plug-in's settings to a JSON file and loads them into the same plug-in in another app or environment.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/plugin-config" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>Saves the settings of a kintone plug-in to a JSON file (export) and loads them into the same plug-in in another app or environment (import). Use it to move settings from a development environment to production, or to keep a backup.</p>
+                <h2>How to use it</h2>
+                <p>Open a plug-in's settings screen from the app settings. Two buttons appear at the bottom left of the screen.</p>
+                <table>
+                    <tr><th>⇩ download</th><td>Downloads the saved settings as a JSON file, named <code>FIRST_8_CHARS_OF_PLUGIN_ID-SUBDOMAIN-APP_ID.json</code>.</td></tr>
+                    <tr><th>⇧ upload</th><td>Choose a JSON file and a confirmation dialog lists its content. Press "OK" to save it as the plug-in's settings.</td></tr>
+                </table>
+                <p>After importing, press kintone's "Update App" to apply it to the live app.</p>
+                <h2>Things to note</h2>
+                <ul>
+                    <li>What is exported is the <b>saved settings</b>. Anything entered on screen but not yet saved is not included.</li>
+                    <li>Importing <b>overwrites</b> the plug-in's settings with the content of the file.</li>
+                    <li>For plug-ins whose settings contain field codes or app IDs, review them to suit the destination environment.</li>
+                    <li>Some plug-ins keep secrets such as API tokens in their settings. Handle exported files with care.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

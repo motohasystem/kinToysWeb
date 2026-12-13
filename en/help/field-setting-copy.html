@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Copy / paste field settings | kinToys</title>
+    <meta name="description" content="In the form editor's field settings dialog, ⬆️ copies the settings as JSON and ⬇️ pastes them into another field.">
+    <meta property="og:title" content="Copy / paste field settings | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/field-setting-copy">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/field-setting-copy">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/field-setting-copy">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Copy / paste field settings</h1>
+                <p>In the form editor's field settings dialog, ⬆️ copies the settings as JSON and ⬇️ pastes them into another field.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/field-setting-copy" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>When you open a field's settings dialog in the app's form editor, <b>⬆️ (copy)</b> and <b>⬇️ (paste)</b> icons appear next to the title.</p>
+                <ul>
+                    <li><b>⬆️</b>: copies the settings in the open dialog to the clipboard as JSON.</li>
+                    <li><b>⬇️</b>: applies the JSON in the clipboard to the open dialog.</li>
+                </ul>
+                <p>Use it when creating several fields with the same settings, or when preparing the same field in another app. Because the JSON is plain text, you can also edit it before pasting, or have a generative AI write it.</p>
+                <h2>How to use it</h2>
+                <ol>
+                    <li>Open the settings dialog of the source field and press ⬆️.</li>
+                    <li>Open the settings dialog of the destination field and press ⬇️.</li>
+                    <li>Check the content and press "Save" in the dialog.</li>
+                </ol>
+                <h2>Settings that can be copied</h2>
+                <ul>
+                    <li>Field name, field code, "Hide field name", required, prohibit duplicate values</li>
+                    <li>Default value, minimum / maximum length or value, thousands separators, unit, decimal places</li>
+                    <li>Options (items and their order, layout, default selection)</li>
+                    <li>Formula and display format; default values of date, time and datetime fields</li>
+                    <li>Link type, attachment thumbnail size, settings of user / department / group selection</li>
+                    <li>Related records: conditions, displayed fields, sort order, additional filter, maximum number of records</li>
+                    <li>Lookup: field mappings, displayed fields, default filter, sort order</li>
+                </ul>
+                <p>Between different field types, only the settings they have in common are applied.</p>
+                <h2>Settings that cannot be copied</h2>
+                <p>Settings chosen in a separate dialog are not applied automatically.</p>
+                <table>
+                    <tr><th>"Datasource App" of related records</th><td>Select it by hand before pasting.</td></tr>
+                    <tr><th>"Datasource App" and "Key Field" of a lookup</th><td>On a new field, select the datasource app by hand and then paste. They cannot be changed on a saved field.</td></tr>
+                    <tr><th>Default value of user / department / group selection</th><td>Set it by hand.</td></tr>
+                </table>
+                <h2>Notes</h2>
+                <ul>
+                    <li>When pasting into another app, settings that refer to fields that do not exist are skipped.</li>
+                    <li>Turn off "Copy field settings as formatted JSON" on the options page to copy single-line JSON. Both forms can be pasted.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

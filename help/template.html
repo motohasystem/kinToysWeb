@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>テンプレート | kinToys</title>
+    <meta name="description" content="%フィールドコード% と書いた場所にレコードの値を差し込んで、メール文面などの定型文を作ります。名前を付けて複数保存し、切り替えて使えます。">
+    <meta property="og:title" content="テンプレート | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/template">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/template">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/template">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>テンプレート</h1>
+                <p>%フィールドコード% と書いた場所にレコードの値を差し込んで、メール文面などの定型文を作ります。名前を付けて複数保存し、切り替えて使えます。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/template" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>あらかじめ作っておいた文章の中に、kintone レコードの値を差し込んでコピーします。メールの文面、チャットへの報告、生成AIへの指示文などを、レコードから一瞬で作れます。</p>
+                <h2>テンプレートを作る</h2>
+                <ol>
+                    <li>ポップアップの「オプション」からオプション画面を開きます。</li>
+                    <li>「テンプレート名」を入力し、テキストエリアにテンプレートを書きます。</li>
+                    <li>「保存」を押します。保存したテンプレートは「履歴」から選んで切り替えられます。</li>
+                </ol>
+                <h2>書き方</h2>
+                <p>値を入れたい場所に、フィールドコードを <code>%</code> で囲んで書きます。</p>
+                <pre><code>%company_name% 御中
+
+請求番号: %invoice_number%
+合計金額: %total_amount% 円</code></pre>
+                <p>テーブル（サブテーブル）は、<code>%テーブルのフィールドコード{</code> と <code>}%</code> で囲んだ部分が行の数だけ繰り返されます。</p>
+                <pre><code>【明細】
+%items{
+%item_name%  %quantity%個  %amount%円
+}%</code></pre>
+                <ul>
+                    <li>フィールドコードは大文字・小文字を区別します。</li>
+                    <li>存在しないフィールドコードは、置き換えられずそのまま残ります。</li>
+                    <li>詳細画面では、数値・計算フィールドは画面の表示どおり（桁区切りや単位付き）に差し込まれます。</li>
+                </ul>
+                <h2>テンプレートを使ってコピーする</h2>
+                <p>ポップアップの「<a href="record-format">レコード単位の書式</a>」で template を選びます。</p>
+                <ul>
+                    <li>詳細画面で<a href="grab-copy">コピー取得</a>: 表示中のレコードを差し込みます。</li>
+                    <li>一覧画面で<a href="grab-copy">コピー取得</a>: 表示中の各レコードを差し込んだ文章を、続けてコピーします。</li>
+                    <li>一覧画面で行をクリック（<a href="quick-copy">クリックコピー</a>の record）: その行のレコードを差し込みます。</li>
+                </ul>
+                <h2>テンプレートの管理と移行</h2>
+                <p>オプション画面の「テンプレート管理」を開くと、並べ替え・削除・インポート・エクスポートができます。</p>
+                <p class="note">テンプレートはこの端末のブラウザにだけ保存され、端末間では同期されません。別の端末で使うときは、エクスポートした JSON ファイルをインポートしてください。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

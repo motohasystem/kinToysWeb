@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Copy / paste filter conditions | kinToys</title>
+    <meta name="description" content="In the list view's filter dialog, ⬆️ copies the conditions and sort order as JSON and ⬇️ pastes them into another view or app.">
+    <meta property="og:title" content="Copy / paste filter conditions | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/filter-copy">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/filter-copy">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/filter-copy">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Copy / paste filter conditions</h1>
+                <p>In the list view's filter dialog, ⬆️ copies the conditions and sort order as JSON and ⬇️ pastes them into another view or app.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/filter-copy" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p><b>⬆️ (copy)</b> and <b>⬇️ (paste)</b> icons appear in the title area of the list view's filter dialog.</p>
+                <ul>
+                    <li><b>⬆️</b>: copies the current filter conditions, the all / any setting and the sort order as JSON.</li>
+                    <li><b>⬇️</b>: applies the JSON in the clipboard to the open dialog.</li>
+                </ul>
+                <p>Reuse a filter you use often in another view or another app, or keep it in a note or chat to share it.</p>
+                <h2>How to use it</h2>
+                <ol>
+                    <li>In the list view, press the filter icon to open the dialog and press ⬆️.</li>
+                    <li>Open the same dialog in the view where you want to paste, and press ⬇️.</li>
+                    <li>Press "Apply" in the dialog to apply it to the list.</li>
+                </ol>
+                <h2>JSON format</h2>
+                <pre><code>{
+  "conditions": [
+    { "field": "Status", "operator": "includes any of", "values": ["In progress"] },
+    { "field": "Company", "operator": "contains", "value": "Sample" }
+  ],
+  "junction": "and",
+  "sort": [
+    { "field": "Record number", "order": "Ascending" }
+  ]
+}</code></pre>
+                <p>The field, operator and order names are recorded exactly as kintone shows them in your display language, so the actual text may differ from this example.</p>
+                <h2>Things to note</h2>
+                <ul>
+                    <li>Pasting <b>clears all existing conditions first</b> and then applies the JSON.</li>
+                    <li>When pasting into another app, conditions on fields that do not exist are skipped.</li>
+                    <li>Because names are recorded as displayed, the JSON may not apply in an environment where kintone uses a different display language.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

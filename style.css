@@ -673,3 +673,82 @@ a {
     margin-left: auto;
     margin-right: auto;
 }
+
+/* ---------- 機能別ヘルプ (/help/, /en/help/) ---------- */
+.help-switch {
+    margin-top: 12px;
+    font-size: 0.9rem;
+}
+
+.prose table {
+    width: 100%;
+    margin: 16px 0;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.prose th,
+.prose td {
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.prose th {
+    background: var(--paper-alt);
+    font-weight: 700;
+}
+
+.prose ol {
+    padding-left: 1.6em;
+}
+
+.prose li {
+    margin: 4px 0;
+}
+
+.prose kbd {
+    font-family: var(--mono);
+    font-size: 0.9em;
+    padding: 0.1em 0.4em;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+}
+
+.prose .note {
+    margin: 16px 0;
+    padding: 12px 16px;
+    background: var(--paper-alt);
+    border-left: 6px solid var(--orange);
+    border-radius: 0 12px 12px 0;
+}
+
+.prose ul.help-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.help-list li {
+    margin: 0;
+    padding: 14px 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.help-list a {
+    display: block;
+    font-weight: 700;
+}
+
+.help-list span {
+    display: block;
+    margin-top: 4px;
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+}

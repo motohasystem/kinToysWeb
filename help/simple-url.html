@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>シンプルURLをコピー | kinToys</title>
+    <meta name="description" content="開いている kintone 画面のURLから、余分なパラメータを取り除いてコピーします。">
+    <meta property="og:title" content="シンプルURLをコピー | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/simple-url">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/simple-url">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/simple-url">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>シンプルURLをコピー</h1>
+                <p>開いている kintone 画面のURLから、余分なパラメータを取り除いてコピーします。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/simple-url" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>kintone のURLには、一覧の並び順や絞り込みの状態などを表す長いパラメータが付くことがあります。この機能は、それらを取り除いた短いURLをクリップボードにコピーします。チャットやメールでレコードや一覧を共有するときに便利です。</p>
+                <h2>使い方</h2>
+                <ol>
+                    <li>共有したい kintone の画面を開きます。</li>
+                    <li>ツールバーの kinToys アイコンを<b>右クリック</b>し、「シンプルURLをコピー」を選びます。</li>
+                </ol>
+                <h2>例</h2>
+                <table>
+                    <tr><th>レコード詳細</th><td><code>…/k/123/show#record=43&amp;l.view=20&amp;l.q…</code><br>→ <code>…/k/123/show#record=43</code></td></tr>
+                    <tr><th>一覧</th><td><code>…/k/123/?view=20&amp;q=…</code><br>→ <code>…/k/123/?view=20</code></td></tr>
+                </table>
+                <h2>補足</h2>
+                <ul>
+                    <li>kintone の画面でのみ動作します。</li>
+                    <li>一覧画面でレコードのURLをまとめて集めたいときは、<a href="quick-copy">クリックコピー</a>の link が使えます。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

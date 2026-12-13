@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>機能別ヘルプ | kinToys</title>
+    <meta name="description" content="kinToys の機能ごとの説明です。知りたい機能を選んでください。">
+    <meta property="og:title" content="機能別ヘルプ | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>機能別ヘルプ</h1>
+                <p>kinToys の機能ごとの説明です。知りたい機能を選んでください。</p>
+                <p class="help-switch"><a href="/en/help/" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>コピーする</h2>
+                <ul class="help-list">
+                    <li><a href="quick-copy">クリックコピー</a><span>一覧画面のセル・行・レコードや、詳細画面のフィールドの値を、クリックするだけでコピーします。ここでは一覧画面でクリックしたときにコピーする範囲（cell / row / record / link）を選びます。</span></li>
+                    <li><a href="grab-copy">コピー取得（Grab Copy）</a><span>開いている画面の内容をまとめてコピーします。一覧・集計画面では表全体、詳細画面ではレコード1件を取得し、結果をプレビューに表示します。</span></li>
+                    <li><a href="delimiter">区切り文字（csv / tsv）</a><span>行・レコード・表をコピーするときの区切り文字です。Excel やスプレッドシートに貼り付けるなら tsv が便利です。</span></li>
+                    <li><a href="record-format">レコード単位の書式</a><span>レコード1件をコピーするときの形式です。csv/tsv、json（別アプリへの貼り付けにも使えます）、template（定型文への差し込み）から選びます。</span></li>
+                    <li><a href="template">テンプレート</a><span>%フィールドコード% と書いた場所にレコードの値を差し込んで、メール文面などの定型文を作ります。名前を付けて複数保存し、切り替えて使えます。</span></li>
+                    <li><a href="image-copy">画像コピー</a><span>詳細画面でコピー取得した内容を、テキストではなく画像としてクリップボードにコピーします。</span></li>
+                    <li><a href="simple-url">シンプルURLをコピー</a><span>開いている kintone 画面のURLから、余分なパラメータを取り除いてコピーします。</span></li>
+                </ul>
+                <h2>貼り付ける</h2>
+                <ul class="help-list">
+                    <li><a href="record-json-paste">レコードJSONの貼り付け</a><span>詳細画面で json 形式でコピーしたレコードを、別アプリのレコード追加・編集画面に貼り付けます。フィールドコードとフィールドタイプが一致するフィールドだけが対象です。</span></li>
+                    <li><a href="subtable-importer">サブテーブルインポーター</a><span>レコードの追加・編集画面で、クリップボードの CSV をテーブルの行としてまとめて追加します。1行目の見出しをテーブルの列名と照合します。</span></li>
+                </ul>
+                <h2>設定をコピー＆ペーストする</h2>
+                <ul class="help-list">
+                    <li><a href="field-setting-copy">フィールド設定のコピー／ペースト</a><span>フォーム編集のフィールド設定ダイアログの内容を、⬆️ で JSON としてコピーし、⬇️ で別のフィールドに貼り付けます。</span></li>
+                    <li><a href="filter-copy">絞り込み条件のコピー／ペースト</a><span>一覧の「絞り込む」ダイアログの条件とソートを、⬆️ で JSON としてコピーし、⬇️ で別の一覧やアプリに貼り付けます。</span></li>
+                    <li><a href="plugin-config">プラグイン設定のエクスポート／インポート</a><span>プラグイン設定画面の内容を JSON ファイルに保存し、別のアプリや環境の同じプラグインに読み込みます。</span></li>
+                </ul>
+                <h2>表示と動作</h2>
+                <ul class="help-list">
+                    <li><a href="linebreak">一覧の改行表示</a><span>一覧画面で、文字列（1行）・文字列（複数行）のセルを改行したまま表示します。</span></li>
+                    <li><a href="toggle">kinToys のオン／オフ</a><span>クリックコピーを一時的に止めるスイッチです。kintone の通常の操作を優先したいときにオフにします。</span></li>
+                </ul>
+                <h2>拡張からヘルプを開くには</h2>
+                <p>kinToys のポップアップ（またはオプション画面）にある「?」ボタンを押すとヘルプモードになります。オレンジの枠で囲まれた kinToys のボタンにカーソルを合わせると短い説明が表示され、クリックするとその機能のページが開きます。ヘルプモードは、案内バーの「終了」か Esc キーで抜けられます。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

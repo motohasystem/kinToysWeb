@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Delimiter (csv / tsv) | kinToys</title>
+    <meta name="description" content="The delimiter used when copying rows, records and tables. Choose tsv to paste into Excel or a spreadsheet.">
+    <meta property="og:title" content="Delimiter (csv / tsv) | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/delimiter">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/delimiter">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/delimiter">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Delimiter (csv / tsv)</h1>
+                <p>The delimiter used when copying rows, records and tables. Choose tsv to paste into Excel or a spreadsheet.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/delimiter" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>Choose the delimiter used when copying rows, records and tables with "[Common] Delimiter" in the popup.</p>
+                <table>
+                    <tr><th>csv</th><td>Separates values with commas (<code>,</code>). Suited to saving as a CSV file or passing to other tools.</td></tr>
+                    <tr><th>tsv</th><td>Separates values with tabs. <b>Paste it straight into Excel or Google Sheets and each value lands in its own cell.</b></td></tr>
+                </table>
+                <h2>Where this setting is used</h2>
+                <ul>
+                    <li><a href="quick-copy">Click to copy</a> with row, and with record (when the format is csv/tsv)</li>
+                    <li><a href="grab-copy">Grab Copy</a> on the list, report and record views</li>
+                </ul>
+                <h2>Notes</h2>
+                <ul>
+                    <li>Each value is wrapped in double quotes (<code>"</code>). A double quote inside a value is written as <code>""</code>, so columns never shift.</li>
+                    <li>When json or template is selected in <a href="record-format">Record format</a>, that format takes priority.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

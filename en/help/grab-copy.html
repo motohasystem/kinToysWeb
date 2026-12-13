@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grab Copy | kinToys</title>
+    <meta name="description" content="Copies the content of the current screen in one go: the whole table in list and report views, or the single record in the record view. The result is shown in the preview.">
+    <meta property="og:title" content="Grab Copy | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/grab-copy">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/grab-copy">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/grab-copy">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Grab Copy</h1>
+                <p>Copies the content of the current screen in one go: the whole table in list and report views, or the single record in the record view. The result is shown in the preview.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/grab-copy" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>Press the "Grab Copy" button in the popup to copy the content of the current kintone screen to the clipboard in one go. You can check what was copied in the "Clipboard Preview" on the right.</p>
+                <p>Open the popup from the kinToys icon in the toolbar, or with the shortcut <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>.</p>
+                <h2>What happens on each screen</h2>
+                <table>
+                    <tr><th>List view</th><td>Copies the table on screen as csv / tsv, according to the <a href="delimiter">delimiter</a>. When <a href="record-format">Record format</a> is json it copies JSON; when it is template it copies each record on screen filled into your <a href="template">template</a>.</td></tr>
+                    <tr><th>Report view</th><td>Copies the result table as csv / tsv.</td></tr>
+                    <tr><th>Record view</th><td>Copies the record on screen in the format chosen in <a href="record-format">Record format</a> (csv/tsv, json or template).</td></tr>
+                    <tr><th>Add / edit screen</th><td>The button changes to "Paste" and you can <a href="record-json-paste">paste record JSON</a>.</td></tr>
+                </table>
+                <h2>Troubleshooting</h2>
+                <ul>
+                    <li>"Invalid URL detected" is shown: run it with a kintone page (<code>https://*.cybozu.com/k/</code>) open. Right after installing or updating the extension, reload the kintone tab.</li>
+                    <li>It cannot be used on the form settings screen (app settings).</li>
+                    <li>If <a href="image-copy">Image copy</a> is enabled in the options, the record view copies an image instead of text.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

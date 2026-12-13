@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>レコードJSONの貼り付け | kinToys</title>
+    <meta name="description" content="詳細画面で json 形式でコピーしたレコードを、別アプリのレコード追加・編集画面に貼り付けます。フィールドコードとフィールドタイプが一致するフィールドだけが対象です。">
+    <meta property="og:title" content="レコードJSONの貼り付け | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/record-json-paste">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/record-json-paste">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/record-json-paste">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>レコードJSONの貼り付け</h1>
+                <p>詳細画面で json 形式でコピーしたレコードを、別アプリのレコード追加・編集画面に貼り付けます。フィールドコードとフィールドタイプが一致するフィールドだけが対象です。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/record-json-paste" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>あるアプリのレコードを、別のアプリのレコード追加画面・編集画面にまとめて貼り付けます。似た構成のアプリ間でレコードを写したいとき、テスト用のデータを入れたいときに使えます。</p>
+                <h2>使い方</h2>
+                <ol>
+                    <li>コピー元のレコードの詳細画面でポップアップを開き、「<a href="record-format">レコード単位の書式</a>」を json にして<a href="grab-copy">コピー取得</a>します。</li>
+                    <li>貼り付け先アプリのレコード<b>追加画面または編集画面</b>を開き、ポップアップを開きます。プレビュー欄が貼り付け欄に、ボタンが「貼り付け」に変わっています。</li>
+                    <li>貼り付け欄で <kbd>Ctrl</kbd>+<kbd>V</kbd> を押します。貼り付け対象のフィールドがチップで表示されます。</li>
+                    <li>貼り付けたくないフィールドは、チップをクリックして外します（もう一度クリックで戻ります）。</li>
+                    <li>「貼り付け」を押すと画面に反映されます。内容を確認してから kintone の「保存」を押してください。</li>
+                </ol>
+                <h2>貼り付けのルール</h2>
+                <ul>
+                    <li><b>フィールドコードとフィールドタイプが両方一致するフィールド</b>だけに貼り付けます。一致しないものは「スキップ」として表示されます。</li>
+                    <li>ドロップダウン・ラジオボタン・チェックボックス・複数選択は、貼り付け先に存在する選択肢だけを反映します。</li>
+                    <li>ルックアップは、値を入れたうえで取得まで実行します。</li>
+                    <li>テーブルは、貼り付け先の列構成に合わせて行を作り直し、一致する列だけを反映します。</li>
+                    <li>kintone REST API 形式（<code>{"record": {…}}</code>）の JSON も貼り付けられます。</li>
+                </ul>
+                <h2>貼り付けられないフィールド</h2>
+                <p>添付ファイル、計算、レコード番号、作成者・更新者、作成日時・更新日時、ステータスなどは対象外です。</p>
+                <p class="note">「貼り付け」を押した時点では、まだ保存されていません。入力欄に反映されるだけなので、取り消したいときは kintone の「キャンセル」を押してください。</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

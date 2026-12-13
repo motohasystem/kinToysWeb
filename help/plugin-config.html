@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>プラグイン設定のエクスポート／インポート | kinToys</title>
+    <meta name="description" content="プラグイン設定画面の内容を JSON ファイルに保存し、別のアプリや環境の同じプラグインに読み込みます。">
+    <meta property="og:title" content="プラグイン設定のエクスポート／インポート | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/plugin-config">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/plugin-config">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/plugin-config">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>プラグイン設定のエクスポート／インポート</h1>
+                <p>プラグイン設定画面の内容を JSON ファイルに保存し、別のアプリや環境の同じプラグインに読み込みます。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/plugin-config" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>kintone プラグインの設定内容を JSON ファイルとして保存（エクスポート）し、別のアプリや別の環境の同じプラグインに読み込み（インポート）ます。開発環境から本番環境へ設定を移すとき、設定のバックアップを取っておきたいときに使えます。</p>
+                <h2>使い方</h2>
+                <p>アプリの設定からプラグインの設定画面を開くと、画面の左下に 2 つのボタンが表示されます。</p>
+                <table>
+                    <tr><th>⇩ download</th><td>保存済みの設定を JSON ファイルとしてダウンロードします。ファイル名は <code>プラグインIDの先頭8文字-サブドメイン-アプリID.json</code> です。</td></tr>
+                    <tr><th>⇧ upload</th><td>JSON ファイルを選ぶと、内容の一覧が確認ダイアログに表示されます。「OK」を押すとプラグインの設定として保存されます。</td></tr>
+                </table>
+                <p>インポートしたあとは、kintone の「アプリを更新」を押して運用環境に反映してください。</p>
+                <h2>注意点</h2>
+                <ul>
+                    <li>エクスポートされるのは<b>保存済みの設定</b>です。画面で入力しただけで保存していない内容は含まれません。</li>
+                    <li>インポートすると、そのプラグインの設定は<b>ファイルの内容で上書き</b>されます。</li>
+                    <li>フィールドコードやアプリIDを設定に持つプラグインは、インポート先の環境に合わせて見直してください。</li>
+                    <li>プラグインによっては、設定に APIトークンなどの秘密の情報が含まれます。エクスポートしたファイルの扱いに注意してください。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Copy simple URL | kinToys</title>
+    <meta name="description" content="Copies the URL of the current kintone page with the unnecessary parameters removed.">
+    <meta property="og:title" content="Copy simple URL | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/simple-url">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/simple-url">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/simple-url">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Copy simple URL</h1>
+                <p>Copies the URL of the current kintone page with the unnecessary parameters removed.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/simple-url" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>kintone URLs often carry long parameters describing the sort order or filter state of a list. This feature copies a short URL with those removed. It is handy for sharing a record or a view by chat or email.</p>
+                <h2>How to use it</h2>
+                <ol>
+                    <li>Open the kintone page you want to share.</li>
+                    <li><b>Right-click</b> the kinToys icon in the toolbar and choose "Copy Simple URL".</li>
+                </ol>
+                <h2>Examples</h2>
+                <table>
+                    <tr><th>Record</th><td><code>…/k/123/show#record=43&amp;l.view=20&amp;l.q…</code><br>→ <code>…/k/123/show#record=43</code></td></tr>
+                    <tr><th>List</th><td><code>…/k/123/?view=20&amp;q=…</code><br>→ <code>…/k/123/?view=20</code></td></tr>
+                </table>
+                <h2>Notes</h2>
+                <ul>
+                    <li>It works only on kintone pages.</li>
+                    <li>To collect record URLs from the list view, use <a href="quick-copy">click to copy</a> with link.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>コピー取得（Grab Copy） | kinToys</title>
+    <meta name="description" content="開いている画面の内容をまとめてコピーします。一覧・集計画面では表全体、詳細画面ではレコード1件を取得し、結果をプレビューに表示します。">
+    <meta property="og:title" content="コピー取得（Grab Copy） | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/help/grab-copy">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/grab-copy">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/grab-copy">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="メニュー" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/">トップ</a></li>
+                    <li><a href="/features">機能</a></li>
+                    <li><a href="/usage">使い方</a></li>
+                    <li><a href="/help/" aria-current="page">ヘルプ</a></li>
+                    <li><a href="/privacy">プライバシー</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>コピー取得（Grab Copy）</h1>
+                <p>開いている画面の内容をまとめてコピーします。一覧・集計画面では表全体、詳細画面ではレコード1件を取得し、結果をプレビューに表示します。</p>
+                <p class="help-switch"><a href="/help/">ヘルプの目次</a> · <a href="/en/help/grab-copy" lang="en" hreflang="en">English</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>できること</h2>
+                <p>ポップアップの「コピー取得」ボタンを押すと、開いている kintone 画面の内容をまとめてクリップボードにコピーします。コピーした内容は右側の「クリップボード プレビュー」で確認できます。</p>
+                <p>ポップアップは、ツールバーの kinToys アイコンか、ショートカット <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> で開きます。</p>
+                <h2>画面ごとの動作</h2>
+                <table>
+                    <tr><th>一覧画面</th><td>表示中の一覧表を、<a href="delimiter">区切り文字</a>で選んだ csv / tsv でコピーします。「<a href="record-format">レコード単位の書式</a>」が json のときは JSON、template のときは表示中の各レコードを<a href="template">テンプレート</a>に差し込んだ文章をコピーします。</td></tr>
+                    <tr><th>集計画面</th><td>集計結果の表を csv / tsv でコピーします。</td></tr>
+                    <tr><th>詳細画面</th><td>表示中のレコード1件を「<a href="record-format">レコード単位の書式</a>」で選んだ形式（csv/tsv・json・template）でコピーします。</td></tr>
+                    <tr><th>追加・編集画面</th><td>ボタンが「貼り付け」に変わり、<a href="record-json-paste">レコードJSONの貼り付け</a>ができます。</td></tr>
+                </table>
+                <h2>うまくいかないとき</h2>
+                <ul>
+                    <li>「無効なURLが検出されました」と表示される: kintone の画面（<code>https://*.cybozu.com/k/</code>）を開いた状態で実行してください。拡張をインストール・更新した直後は、kintone のタブを再読み込みしてください。</li>
+                    <li>フォームの設定画面（アプリの設定）では実行できません。</li>
+                    <li>オプションで<a href="image-copy">画像コピー</a>を有効にしていると、詳細画面ではテキストではなく画像がコピーされます。</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/">トップ</a></li>
+                <li><a href="/features">機能</a></li>
+                <li><a href="/usage">使い方</a></li>
+                <li><a href="/help/">ヘルプ</a></li>
+                <li><a href="/privacy">プライバシーポリシー</a></li>
+                <li><a href="/llm.txt">llm.txt</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+                <li><a href="https://note.com/motohasystem/m/m4abef4516e33">note</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

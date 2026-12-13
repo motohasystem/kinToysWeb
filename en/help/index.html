@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Help by feature | kinToys</title>
+    <meta name="description" content="An explanation of each kinToys feature. Pick the feature you want to know about.">
+    <meta property="og:title" content="Help by feature | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Help by feature</h1>
+                <p>An explanation of each kinToys feature. Pick the feature you want to know about.</p>
+                <p class="help-switch"><a href="/help/" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>Copy</h2>
+                <ul class="help-list">
+                    <li><a href="quick-copy">Click to copy</a><span>Copy a cell, row or record in the list view, or a field value in the record view, with a single click. This setting chooses what a click in the list view copies (cell / row / record / link).</span></li>
+                    <li><a href="grab-copy">Grab Copy</a><span>Copies the content of the current screen in one go: the whole table in list and report views, or the single record in the record view. The result is shown in the preview.</span></li>
+                    <li><a href="delimiter">Delimiter (csv / tsv)</a><span>The delimiter used when copying rows, records and tables. Choose tsv to paste into Excel or a spreadsheet.</span></li>
+                    <li><a href="record-format">Record format</a><span>The format used when copying a single record: csv/tsv, json (also used for pasting into another app) or template (fills in your own text).</span></li>
+                    <li><a href="template">Templates</a><span>Build text such as an email body by writing %field_code% where a record value should go. You can save several templates by name and switch between them.</span></li>
+                    <li><a href="image-copy">Image copy</a><span>Copies the Grab Copy result of the record view to the clipboard as an image instead of text.</span></li>
+                    <li><a href="simple-url">Copy simple URL</a><span>Copies the URL of the current kintone page with the unnecessary parameters removed.</span></li>
+                </ul>
+                <h2>Paste</h2>
+                <ul class="help-list">
+                    <li><a href="record-json-paste">Paste record JSON</a><span>Pastes a record copied in json format into the add or edit screen of another app. Only fields whose field code and field type both match are filled in.</span></li>
+                    <li><a href="subtable-importer">Subtable importer</a><span>On the add or edit screen, adds the CSV in your clipboard to a table as new rows. The first line is matched against the table's column names.</span></li>
+                </ul>
+                <h2>Copy and paste settings</h2>
+                <ul class="help-list">
+                    <li><a href="field-setting-copy">Copy / paste field settings</a><span>In the form editor's field settings dialog, ⬆️ copies the settings as JSON and ⬇️ pastes them into another field.</span></li>
+                    <li><a href="filter-copy">Copy / paste filter conditions</a><span>In the list view's filter dialog, ⬆️ copies the conditions and sort order as JSON and ⬇️ pastes them into another view or app.</span></li>
+                    <li><a href="plugin-config">Export / import plug-in settings</a><span>Saves a plug-in's settings to a JSON file and loads them into the same plug-in in another app or environment.</span></li>
+                </ul>
+                <h2>Display and behavior</h2>
+                <ul class="help-list">
+                    <li><a href="linebreak">Line breaks in the list view</a><span>Shows single-line and multi-line text cells in the list view with their line breaks.</span></li>
+                    <li><a href="toggle">kinToys on / off</a><span>Temporarily turns off click-to-copy. Switch it off when you want kintone's normal behavior.</span></li>
+                </ul>
+                <h2>Opening help from the extension</h2>
+                <p>Press the "?" button in the kinToys popup (or on the options page) to enter help mode. Hover over a kinToys button outlined in orange to see a short explanation, and click it to open that feature's page. Leave help mode with "Exit" on the guide bar or with the Esc key.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>

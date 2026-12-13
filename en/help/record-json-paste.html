@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paste record JSON | kinToys</title>
+    <meta name="description" content="Pastes a record copied in json format into the add or edit screen of another app. Only fields whose field code and field type both match are filled in.">
+    <meta property="og:title" content="Paste record JSON | kinToys">
+    <meta property="og:image" content="https://kintoys.app/img/k%5EC_full.png">
+    <link rel="canonical" href="https://kintoys.app/en/help/record-json-paste">
+    <link rel="alternate" hreflang="ja" href="https://kintoys.app/help/record-json-paste">
+    <link rel="alternate" hreflang="en" href="https://kintoys.app/en/help/record-json-paste">
+    <link rel="icon" type="image/png" href="/img/k%5EC_full.png">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/en/help/"><img src="/img/k%5EC_full.png" alt="">kinToys</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <ul>
+                    <li><a href="/en/help/" aria-current="page">Help</a></li>
+                    <li><a href="/">Japanese site</a></li>
+                    <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="wrap">
+                <h1>Paste record JSON</h1>
+                <p>Pastes a record copied in json format into the add or edit screen of another app. Only fields whose field code and field type both match are filled in.</p>
+                <p class="help-switch"><a href="/en/help/">Help contents</a> · <a href="/help/record-json-paste" lang="ja" hreflang="ja">日本語</a></p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap prose">
+                <h2>What it does</h2>
+                <p>Pastes a record from one app into the add or edit screen of another app in one go. Use it to carry records between apps with a similar structure, or to enter test data.</p>
+                <h2>How to use it</h2>
+                <ol>
+                    <li>On the record view of the source record, open the popup, set <a href="record-format">Record format</a> to json and press <a href="grab-copy">Grab Copy</a>.</li>
+                    <li>Open the <b>add or edit screen</b> of a record in the destination app and open the popup. The preview has become a paste area and the button reads "Paste".</li>
+                    <li>Press <kbd>Ctrl</kbd>+<kbd>V</kbd> in the paste area. The fields that will be pasted are shown as chips.</li>
+                    <li>Click a chip to exclude a field you do not want to paste (click again to restore it).</li>
+                    <li>Press "Paste" to fill in the screen. Check the content, then press kintone's "Save".</li>
+                </ol>
+                <h2>Pasting rules</h2>
+                <ul>
+                    <li>Only fields whose <b>field code and field type both match</b> are pasted. The others are listed under "Skip".</li>
+                    <li>For drop-downs, radio buttons, check boxes and multi-choice fields, only options that exist in the destination are applied.</li>
+                    <li>For lookups, the value is entered and the lookup is then run.</li>
+                    <li>Tables are rebuilt to fit the destination's columns, and only matching columns are applied.</li>
+                    <li>JSON in the kintone REST API form (<code>{"record": {…}}</code>) is also accepted.</li>
+                </ul>
+                <h2>Fields that cannot be pasted</h2>
+                <p>Attachments, calculated fields, record number, created by / updated by, created / updated datetime, status and similar fields are excluded.</p>
+                <p class="note">Nothing is saved when you press "Paste". It only fills in the input fields, so press kintone's "Cancel" if you want to discard it.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <ul>
+                <li><a href="/en/help/">Help</a></li>
+                <li><a href="/">Japanese site</a></li>
+                <li><a href="https://chromewebstore.google.com/detail/kintoys/johmoplafihagepgbceblbhlmacejoee">Chrome Web Store</a></li>
+                <li><a href="https://github.com/motohasystem/kinToys">GitHub</a></li>
+            </ul>
+            <small>&copy; <span id="year">2026</span> kinToys</small>
+        </div>
+    </footer>
+    <script src="/main.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1VC62B4WWE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-1VC62B4WWE');
+    </script>
+</body>
+</html>
