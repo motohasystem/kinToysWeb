@@ -36,3 +36,7 @@ kinToys 拡張のヘルプモードから開かれるページです。機能 1 
 - 拡張がこの URL を直接開くので、ファイル名（機能ID）は変えないでください。機能ID は拡張側の `src/lib/help_mode.ts` の `HELP_FEATURES` と対応しています。
 - ページの先頭のタイトルと概要は、拡張の吹き出しの文言（`_locales` の `help_<機能ID>_title` / `help_<機能ID>_summary`）と同じにしています。
 - 機能を追加するときは、日本語と英語のページを作り、`docs/.vitepress/config.mts` の `helpSidebarJa` / `helpSidebarEn` と各言語の目次（`index.md`）に追加します。
+
+## ホスティング
+
+https://kintoys.app は Cloudflare で配信しています（以前の AWS Amplify / GitHub Pages は使っていません）。ビルド結果の `docs/.vitepress/dist` もコミットしています。
