@@ -87,7 +87,7 @@
                 <h2>画面クリックでコピー</h2>
                 <p>一覧画面・詳細画面をクリックしてコピーできます。</p>
                 <figure class="shot">
-                    <img src="img/click_copy_demo.gif" alt="kintone の一覧画面のセルをクリックしてコピーし、別のアプリに貼り付けているデモ" width="800" height="450" loading="lazy">
+                    <img src="img/click_copy_demo.gif" alt="Kintone の一覧画面のセルをクリックしてコピーし、別のアプリに貼り付けているデモ" width="800" height="450" loading="lazy">
                     <figcaption>一覧画面をクリックしてコピー</figcaption>
                 </figure>
                 <ul>
@@ -111,7 +111,7 @@
                     <li>プラグイン設定画面で、設定ファイルをダウンロード / アップロード</li>
                 </ul>
                 <figure class="shot tall">
-                    <img src="img/field_settings_dialog.png" alt="kintone のフィールド設定ダイアログ(チェックボックスの設定)に項目をまとめて貼り付けた例" width="784" height="964" loading="lazy">
+                    <img src="img/field_settings_dialog.png" alt="Kintone のフィールド設定ダイアログ(チェックボックスの設定)に項目をまとめて貼り付けた例" width="784" height="964" loading="lazy">
                     <figcaption>フィールド設定ダイアログへの貼り付け</figcaption>
                 </figure>
 
@@ -127,7 +127,7 @@
         <section class="section" id="template">
             <div class="wrap prose">
                 <h2>テンプレート記法</h2>
-                <p>kinToys では、kintone のフィールド値を埋め込むテンプレートを使えます。テンプレートはオプション画面で作成し、ポップアップのラジオボタンを <code>template</code> にしているときのコピーに適用されます。</p>
+                <p>kinToys では、Kintone のフィールド値を埋め込むテンプレートを使えます。テンプレートはオプション画面で作成し、ポップアップのラジオボタンを <code>template</code> にしているときのコピーに適用されます。</p>
 
                 <h3>% 記法(フィールド単体の置換)</h3>
                 <p>フィールドコードを <code>%</code> で囲んで指定すると、そのフィールドの値に置き換わります。</p>
@@ -141,9 +141,9 @@
                 <pre><code>このフィールドには『あいうえお』と記入されています。</code></pre>
 
                 <h3>ループ記法(テーブルの展開)</h3>
-                <p>kintone アプリのテーブル(サブテーブル)を展開できます。ループは <code>%フィールドコード{</code> で始まり、<code>}%</code> で終わります。</p>
+                <p>Kintone アプリのテーブル(サブテーブル)を展開できます。ループは <code>%フィールドコード{</code> で始まり、<code>}%</code> で終わります。</p>
                 <figure class="shot medium">
-                    <img src="img/template_table.png" alt="文字列(1行)と文字列(複数行)の列を持つ kintone のサブテーブルの例" width="745" height="294" loading="lazy">
+                    <img src="img/template_table.png" alt="文字列(1行)と文字列(複数行)の列を持つ Kintone のサブテーブルの例" width="745" height="294" loading="lazy">
                     <figcaption>展開できるサブテーブルの例</figcaption>
                 </figure>
                 <p>たとえば次のテンプレートで JSON を出力できます。</p>
@@ -155,7 +155,7 @@
   } %joint%
 }%
 ]</code></pre>
-                <p>kinToys のテンプレートには今のところ条件分岐がありません。JSON の要素区切りのカンマのように「最後の要素だけ不要」なものは、kintone アプリ側にカンマの要否を持つフィールドを用意してください。上の例では <code>%joint%</code> というフィールドにカンマを持たせています。kintone の計算式を組み合わせれば、より柔軟な出力が可能です。</p>
+                <p>kinToys のテンプレートには今のところ条件分岐がありません。JSON の要素区切りのカンマのように「最後の要素だけ不要」なものは、Kintone アプリ側にカンマの要否を持つフィールドを用意してください。上の例では <code>%joint%</code> というフィールドにカンマを持たせています。Kintone の計算式を組み合わせれば、より柔軟な出力が可能です。</p>
             </div>
         </section>
 
